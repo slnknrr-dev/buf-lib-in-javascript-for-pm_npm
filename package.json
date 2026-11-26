@@ -1,0 +1,74 @@
+{
+  "name": "@slnknrr/buf-im",
+  "version": "1.2.0",
+  "description": "Zero-allocation byte engine for Uint8Array, any ArrayBufferView, ArrayBuffer and byte arrays: 0/1/-1 comparison that tells kind apart, memcmp, constant-time equality, multi-needle search, bit fields at a bit offset, integers of any width, LEB128 varints, CRC-32/Adler-32/FNV-1a, splitting and trimming without copying, byte histograms and entropy, file-type sniffing, hex dump.",
+  "keywords": [
+    "buffer",
+    "uint8array",
+    "arraybuffer",
+    "typedarray",
+    "dataview",
+    "bytes",
+    "compare",
+    "memcmp",
+    "constant-time",
+    "search",
+    "aho-corasick",
+    "bitfield",
+    "varint",
+    "leb128",
+    "crc32",
+    "adler32",
+    "fnv1a",
+    "entropy",
+    "magic-bytes",
+    "hexdump",
+    "zero-allocation"
+  ],
+  "license": "MIT",
+  "author": "Yury Slinkin <slnknrr.dev@gmail.com> (https://github.com/slnknrr-dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slnknrr-dev/buf-lib-in-javascript-for-pm_npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/slnknrr-dev/buf-lib-in-javascript-for-pm_npm/issues"
+  },
+  "homepage": "https://github.com/slnknrr-dev/buf-lib-in-javascript-for-pm_npm/tree/buf-im#readme",
+  "funding": {
+    "type": "ko-fi",
+    "url": "https://ko-fi.com/slnknrr"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/buf-im.d.ts",
+      "default": "./src/buf-im.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./src/buf-im.js",
+  "types": "./types/buf-im.d.ts",
+  "files": [
+    "src",
+    "types/buf-im.d.ts",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/index.js",
+    "types": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run types && npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
